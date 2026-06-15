@@ -1,0 +1,9 @@
+{
+  "rtsp_port": 554,
+  "cameras": [
+    { "name": "Entrance", "ip": "192.168.20.11" },
+    { "name": "Warehouse", "ip": "192.168.20.12" },
+    { "name": "Loading Bay", "ip": "192.168.20.13" },
+    { "name": "NVR", "ip": "192.168.20.10", "rtsp_port": 0 }
+  ]
+}

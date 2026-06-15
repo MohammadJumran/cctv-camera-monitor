@@ -1,0 +1,4 @@
+cameras.json
+cctv-status.log
+__pycache__/
+*.pyc
